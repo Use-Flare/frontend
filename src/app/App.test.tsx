@@ -1,22 +1,14 @@
-import { render, screen } from '@testing-library/react';
+import { screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
-import { MemoryRouter } from 'react-router-dom';
 import { describe, expect, it } from 'vitest';
 
 import { App } from '@/app/App';
 import { APP_NAME } from '@/shared/constants/app';
-
-function renderApp(path: string) {
-  return render(
-    <MemoryRouter initialEntries={[path]}>
-      <App />
-    </MemoryRouter>,
-  );
-}
+import { renderWithProviders } from '@/tests/renderWithProviders';
 
 describe('App routing', () => {
   it('renders the home page', () => {
-    renderApp('/');
+    renderWithProviders(<App />);
 
     expect(
       screen.getByRole('heading', {
@@ -27,7 +19,9 @@ describe('App routing', () => {
   });
 
   it('renders the 404 page for an unknown route', () => {
-    renderApp('/unknown-page');
+    renderWithProviders(<App />, {
+      route: '/unknown-page',
+    });
 
     expect(
       screen.getByRole('heading', {
@@ -40,7 +34,9 @@ describe('App routing', () => {
   it('navigates back to the home page', async () => {
     const user = userEvent.setup();
 
-    renderApp('/unknown-page');
+    renderWithProviders(<App />, {
+      route: '/unknown-page',
+    });
 
     await user.click(
       screen.getByRole('link', {
