@@ -1,0 +1,27 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "empty": "No data available",
+    "retry": "Try again",
+    "backToHome": "Back to home",
+    "language": "Language",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close"
+  },
+  "home": {
+    "subtitle": "Music streaming platform",
+    "development": "Web application under development"
+  },
+  "notFound": {
+    "title": "Page not found"
+  },
+  "errors": {
+    "network": "Network error",
+    "unauthorized": "Authentication required",
+    "forbidden": "Access denied",
+    "server": "Internal server error",
+    "unknown": "Unknown error"
+  }
+}

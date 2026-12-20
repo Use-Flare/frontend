@@ -1,5 +1,23 @@
+import { Box } from '@mui/material';
+
 import { AppRouter } from '@/app/router/AppRouter';
+import { LanguageSwitcher } from '@/features/language-switcher/LanguageSwitcher';
 
 export function App() {
-  return <AppRouter />;
+  return (
+    <>
+      <Box
+        sx={{
+          position: 'absolute',
+          top: 24,
+          right: 24,
+          zIndex: 1,
+        }}
+      >
+        <LanguageSwitcher />
+      </Box>
+
+      <AppRouter />
+    </>
+  );
 }

@@ -1,7 +1,10 @@
 import { Button, Container, Stack, Typography } from '@mui/material';
+import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 
 export function NotFoundPage() {
+  const { t } = useTranslation();
+
   return (
     <Container maxWidth="md">
       <Stack
@@ -16,10 +19,10 @@ export function NotFoundPage() {
           404
         </Typography>
 
-        <Typography variant="h6">Сторінку не знайдено</Typography>
+        <Typography variant="h6">{t('notFound.title')}</Typography>
 
         <Button component={Link} to="/" variant="contained">
-          На головну
+          {t('common.backToHome')}
         </Button>
       </Stack>
     </Container>
