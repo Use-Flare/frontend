@@ -74,4 +74,22 @@ describe('Language switching', () => {
 
     expect(screen.getByRole('link', { name: 'Back to home' })).toBeInTheDocument();
   });
+
+  it('keeps the active language when selected again', async () => {
+    const user = userEvent.setup();
+
+    renderWithProviders(<App />);
+
+    const ukrainianButton = screen.getByRole('button', {
+      name: 'Українська',
+    });
+
+    expect(ukrainianButton).toHaveAttribute('aria-pressed', 'true');
+
+    await user.click(ukrainianButton);
+
+    expect(ukrainianButton).toHaveAttribute('aria-pressed', 'true');
+
+    expect(screen.getByText('Музична стримінгова платформа')).toBeInTheDocument();
+  });
 });
