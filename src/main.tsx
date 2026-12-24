@@ -5,6 +5,7 @@ import { BrowserRouter } from 'react-router-dom';
 import { App } from '@/app/App';
 import { AppProviders } from '@/app/providers/AppProviders';
 import { i18nReady } from '@/shared/config/i18n';
+import '@/shared/config/env';
 
 async function bootstrap() {
   const rootElement = document.getElementById('root');

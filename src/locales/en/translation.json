@@ -18,10 +18,16 @@
     "title": "Page not found"
   },
   "errors": {
-    "network": "Network error",
-    "unauthorized": "Authentication required",
-    "forbidden": "Access denied",
-    "server": "Internal server error",
-    "unknown": "Unknown error"
+    "network": "Network error. Check your internet connection.",
+    "timeout": "The server response timed out.",
+    "badRequest": "Invalid request.",
+    "unauthorized": "Authentication required.",
+    "forbidden": "You do not have permission to perform this action.",
+    "notFound": "The requested resource was not found.",
+    "conflict": "A data conflict occurred.",
+    "validation": "Please check your input.",
+    "tooManyRequests": "Too many requests. Please try again later.",
+    "server": "Internal server error.",
+    "unknown": "An unknown error occurred."
   }
 }
