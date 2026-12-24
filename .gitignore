@@ -25,3 +25,17 @@ Thumbs.db
 .vscode/
 .idea/
 *.log
+
+# Frontend
+.vite/
+*.tsbuildinfo
+*.local
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Environment
+.env.*
+!.env.example

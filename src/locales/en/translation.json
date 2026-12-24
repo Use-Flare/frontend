@@ -1,0 +1,33 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "empty": "No data available",
+    "retry": "Try again",
+    "backToHome": "Back to home",
+    "language": "Language",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close"
+  },
+  "home": {
+    "subtitle": "Music streaming platform",
+    "development": "Web application under development"
+  },
+  "notFound": {
+    "title": "Page not found"
+  },
+  "errors": {
+    "network": "Network error. Check your internet connection.",
+    "timeout": "The server response timed out.",
+    "badRequest": "Invalid request.",
+    "unauthorized": "Authentication required.",
+    "forbidden": "You do not have permission to perform this action.",
+    "notFound": "The requested resource was not found.",
+    "conflict": "A data conflict occurred.",
+    "validation": "Please check your input.",
+    "tooManyRequests": "Too many requests. Please try again later.",
+    "server": "Internal server error.",
+    "unknown": "An unknown error occurred."
+  }
+}
