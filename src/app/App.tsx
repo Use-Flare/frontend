@@ -2,6 +2,7 @@ import { Box } from '@mui/material';
 
 import { AppRouter } from '@/app/router/AppRouter';
 import { LanguageSwitcher } from '@/features/language-switcher/LanguageSwitcher';
+import { Notification } from '@/shared/ui/notification/Notification';
 
 export function App() {
   return (
@@ -18,6 +19,8 @@ export function App() {
       </Box>
 
       <AppRouter />
+
+      <Notification />
     </>
   );
 }
