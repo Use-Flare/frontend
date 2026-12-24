@@ -3,6 +3,11 @@ import { describe, expect, it } from 'vitest';
 import { envSchema } from '@/shared/config/env.schema';
 
 describe('Environment validation', () => {
+  it('accepts the same-origin API proxy', () => {
+    expect(envSchema.safeParse({ VITE_API_URL: '/api' }).success).toBe(true);
+    expect(envSchema.safeParse({ VITE_API_URL: '/other' }).success).toBe(false);
+  });
+
   it('accepts a valid HTTP API URL', () => {
     const result = envSchema.safeParse({
       VITE_API_URL: 'http://localhost:8000/api',

@@ -29,5 +29,41 @@
     "tooManyRequests": "Too many requests. Please try again later.",
     "server": "Internal server error.",
     "unknown": "An unknown error occurred."
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Register",
+    "resend": "Resend confirmation email",
+    "forgot": "Recover password",
+    "confirm": "Confirm email",
+    "reset": "Reset password",
+    "email": "Email",
+    "password": "Password",
+    "token": "One-time token",
+    "tokenHelp": "Use the email link or paste the token.",
+    "invalidEmail": "Enter a valid email address.",
+    "invalidPassword": "Password must be 8–128 characters long.",
+    "invalidToken": "Invalid or expired token. Request a new email.",
+    "loginForbidden": "Verify your email. If your account is blocked, contact an administrator.",
+    "invalidCredentials": "Incorrect email or password.",
+    "emailExists": "An account with this email already exists.",
+    "registerSuccess": "Registration accepted. Check your email and confirm the address before signing in.",
+    "mailSent": "If the address belongs to an eligible account, an email will be sent.",
+    "confirmSuccess": "Email confirmed. You can now sign in.",
+    "resetSuccess": "Password changed. Sign in with the new password.",
+    "profile": "Profile",
+    "logout": "Sign out",
+    "loggedOut": "You have signed out.",
+    "logoutFailed": "Signed out locally. The server could not confirm session revocation.",
+    "sessionUnavailable": "Could not restore the session. Try again.",
+    "artistArea": "Artist dashboard",
+    "moderatorArea": "Moderator dashboard",
+    "adminArea": "Admin dashboard",
+    "roles": {
+      "Listener": "Listener",
+      "Artist": "Artist",
+      "Moderator": "Moderator",
+      "Admin": "Administrator"
+    }
   }
 }
