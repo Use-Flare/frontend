@@ -4,6 +4,7 @@ import { Route, Routes, useLocation } from 'react-router-dom';
 import { RequireSession } from '@/features/auth/RequireSession';
 import { restoreSession } from '@/features/auth/session';
 import { AuthPage, ProfilePage, RolePage } from '@/pages/auth/AuthPages';
+import { PlayerPage } from '@/pages/player/PlayerPage';
 import { HomePage } from '@/pages/home/HomePage';
 import { NotFoundPage } from '@/pages/not-found/NotFoundPage';
 
@@ -30,6 +31,7 @@ export function AppRouter() {
       <Route path="/auth/confirm" element={<AuthPage key="confirm" mode="confirm" />} />
       <Route path="/auth/reset" element={<AuthPage key="reset" mode="reset" />} />
       <Route element={<RequireSession />}>
+        <Route path="/player" element={<PlayerPage />} />
         <Route path="/profile" element={<ProfilePage />} />
       </Route>
       <Route element={<RequireSession roles={['Artist']} />}>

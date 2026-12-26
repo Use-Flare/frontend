@@ -2,7 +2,12 @@ import { fileURLToPath, URL } from 'node:url';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vitest/config';
 
-const authProxy = {
+const apiProxy = {
+  '/api/audio': {
+    target: 'http://127.0.0.1:5102',
+    changeOrigin: true,
+    rewrite: (path: string) => path.slice(4),
+  },
   '/api': {
     target: 'http://127.0.0.1:5101',
     changeOrigin: true,
@@ -22,12 +27,12 @@ export default defineConfig({
   server: {
     port: 5173,
     strictPort: true,
-    proxy: authProxy,
+    proxy: apiProxy,
   },
 
   preview: {
     port: 4273,
-    proxy: authProxy,
+    proxy: apiProxy,
     strictPort: true,
   },
 
