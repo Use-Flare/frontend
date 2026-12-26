@@ -235,6 +235,9 @@ export function ProfilePage() {
 
   return (
     <AuthLayout title={t('auth.profile')}>
+      <Button variant="contained" href="/player">
+        {t('player.title')}
+      </Button>
       <Typography>{profile?.email}</Typography>
       <Typography>{profile ? t(`auth.roles.${profile.role}`) : ''}</Typography>
       {profile?.role === 'Artist' && (

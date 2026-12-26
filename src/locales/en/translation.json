@@ -65,5 +65,26 @@
       "Moderator": "Moderator",
       "Admin": "Administrator"
     }
+  },
+  "player": {
+    "title": "Audio player",
+    "upload": "Upload audio",
+    "processing": "Processing audio…",
+    "hint": "Choose your own MP3 or WAV up to 20 MiB, or open a track you own by ID.",
+    "id": "Track ID",
+    "open": "Open",
+    "track": "My track",
+    "preview": "Play preview",
+    "full": "Play full track",
+    "half": "Jump to 50%",
+    "playing": "Playing",
+    "invalidFile": "Choose a non-empty MP3 or WAV file up to 20 MiB.",
+    "invalidId": "Enter a valid track UUID.",
+    "decode": "Unable to decode this recording.",
+    "missing": "Track not found in your account.",
+    "rangeFailed": "Invalid audio range or unexpected server response.",
+    "unsupported": "Open the player at localhost or over HTTPS with service workers enabled and reload.",
+    "blocked": "Press Play on the audio controls to start.",
+    "playFailed": "Playback failed. Try opening the recording again."
   }
 }
